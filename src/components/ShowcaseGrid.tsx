@@ -29,7 +29,18 @@ export default function ShowcaseGrid() {
         {images.map((img, i) => (
           <Reveal key={img.src} delay={i * 0.08} className={`shrink-0 ${i % 2 ? "md:-mt-5" : "md:mt-5"}`}>
             <div className="group relative w-[10.625rem] md:w-[9.375rem] lg:w-[11.875rem] aspect-[3/4] overflow-hidden">
-              <Image src={img.src} alt={img.alt} fill sizes="220px" className="photo" />
+              {/* Full colour always; on hover the photo zooms and a thin frame line draws in around it */}
+              <Image
+                src={img.src}
+                alt={img.alt}
+                fill
+                sizes="220px"
+                className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.08]"
+              />
+              <span
+                aria-hidden
+                className="pointer-events-none absolute inset-2.5 border border-cream opacity-0 scale-[1.06] transition-all duration-500 ease-out group-hover:opacity-100 group-hover:scale-100"
+              />
             </div>
           </Reveal>
         ))}

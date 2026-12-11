@@ -31,7 +31,7 @@ export default function Hero() {
       <Shape kind="leaf" className="-right-10 top-20 w-[clamp(11.25rem,22*var(--vw),21.25rem)]" />
       <Shape kind="pinwheel" className="left-[5%] bottom-24 w-[clamp(5.625rem,10*var(--vw),9.375rem)]" />
 
-      <div className="flex-1 flex flex-col items-center justify-center px-6 pt-8 pb-8 text-center">
+      <div className="flex-1 flex flex-col items-center justify-center px-6 pt-2 pb-14 md:pb-20 text-center">
         <h1 className="display uppercase text-[clamp(2.6rem,13.5*var(--vw),12rem)]">
           <span className="block overflow-hidden">
             <motion.span className="block" {...rise(0)}>
@@ -52,12 +52,12 @@ export default function Hero() {
         />
 
         <motion.div
-          className="mt-8 md:mt-10 max-w-2xl space-y-6"
+          className="mt-6 md:mt-8 max-w-2xl space-y-6"
           initial={{ opacity: 0, y: 16 }}
           animate={delay === null ? {} : { opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: (delay ?? 0) + 0.9 }}
         >
-          <p className="text-lg md:text-[1.375rem] leading-relaxed text-ink/80">
+          <p className="text-base md:text-[1.25rem] leading-relaxed text-ink/80">
             Concept-led luxury interiors, designed around who you are and how you live. Every home begins with a unique vision, brought to life with thoughtful design and exceptional attention to detail.
           </p>
           <Link href="/book" className="btn btn-outline whitespace-nowrap px-6 md:px-8 py-5 tracking-[0.14em] md:tracking-[0.22em] md:text-[max(0.9375rem,13px)]">

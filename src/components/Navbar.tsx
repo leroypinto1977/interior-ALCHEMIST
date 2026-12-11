@@ -32,7 +32,7 @@ export default function Navbar() {
 
         <nav className="hidden lg:flex items-center gap-10">
           {links.map((l) => (
-            <Link key={l.name} href={l.href} className="eyebrow relative py-1 group">
+            <Link key={l.name} href={l.href} className="eyebrow md:text-[max(0.875rem,12px)] relative py-1 group">
               {l.name}
               <span className="absolute left-0 -bottom-0.5 h-px w-full bg-ink scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300" />
             </Link>

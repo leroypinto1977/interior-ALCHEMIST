@@ -31,8 +31,9 @@ export default function About() {
         </Reveal>
         <Reveal delay={0.2}>
           <div className="mt-10 max-w-2xl mx-auto space-y-5 text-taupe text-base md:text-lg leading-relaxed">
+            <p className="font-serif text-ink text-[clamp(2rem,3.4*var(--vw),3rem)] leading-tight">Every home begins with an idea.</p>
             <p>
-              Every home begins with an idea. We create one for yours, drawn from your personality and the way you live, and shape every material, light, and detail around it.
+              We create one for yours, drawn from your personality and the way you live, and shape every material, light, and detail around it.
             </p>
             <p>
               And because we design and execute every project, the concept doesn&apos;t remain on paper. We bring it to life, exactly as envisioned.
